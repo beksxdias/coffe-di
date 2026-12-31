@@ -1,0 +1,70 @@
+# Фотографии
+
+Все снимки — Unsplash License (свободное коммерческое использование).
+
+- espresso: Iván Antonio, https://unsplash.com/photos/espresso-in-white-mug-with-spoon-Vvf_QHJrjZc
+- americano: Olena Bohovyk, https://unsplash.com/photos/a-cup-of-coffee-sitting-on-top-of-a-wooden-table-QFZgElMutbk
+- cappuccino: Abolfazl eslami, https://unsplash.com/photos/white-ceramic-cup-with-saucer-on-brown-wooden-table-c8gSQkwWoRA
+- latte: ABHISHEK HAJARE, https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-f5H7CisZYhQ
+- raf: Mona Jain, https://unsplash.com/photos/a-cup-of-coffee-sits-on-a-brown-surface-KVOdNW3_O50
+- mocha: Zoe, https://unsplash.com/photos/white-ceramic-mug-on-brown-wooden-table-gXtvTOs4tzg
+- ice-latte: Nathan Dumlao, https://unsplash.com/photos/clear-glass-filled-ice-coffee-vZOZJH_xkUk
+- vanilla-latte: Tim Schmidbauer, https://unsplash.com/photos/latte-with-leaf-latte-art-gFpPhn4PFHQ
+- caramel-latte: Tetiana Shyshkina, https://unsplash.com/photos/white-ice-cream-on-brown-cone-4Lqjr8gu_bg
+- flat-white: Dani, https://unsplash.com/photos/cup-of-coffee-on-saucer-ZLqxSzvVr7I
+- cortado: Büşra İnce, https://unsplash.com/photos/a-cup-of-coffee-sitting-on-top-of-a-wooden-tray-djWJLL91_KQ
+- ice-americano: Zac Sopak, https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-SAcEWGdT0SM
+- classic-milk-tea: Oscar Ramirez, https://unsplash.com/photos/a-glass-filled-with-liquid-sitting-on-top-of-a-table-GzuqroRnf4E
+- taro-milk-tea: Coffeefy Workafe, https://unsplash.com/photos/white-ceramic-cup-with-heart-design-RP7y32Tq9pQ
+- strawberry-milk-tea: ikhsan baihaqi, https://unsplash.com/photos/pink-ice-cream-on-white-ceramic-plate-DlhfsnrX2es
+- mango-bubble-tea: You Le, https://unsplash.com/photos/a-refreshing-mango-smoothie-topped-with-fruit-34sdIHrD0-I
+- matcha-bubble-tea: juan saav, https://unsplash.com/photos/iced-matcha-latte-with-milk-and-ice-5TTA0ghtF0k
+- brown-sugar-bubble-tea: Najib Chari, https://unsplash.com/photos/brown-sugar-bubble-tea-with-cream-topping-xRhbQn0HsfI
+- passion-fruit-tea: Bảo Ngọc Hồ, https://unsplash.com/photos/two-red-apples-and-kiwi-fruits-zh5mfU2-ByQ
+- blueberry-bubble-tea: Wesual Click, https://unsplash.com/photos/rock-glasses-surrounded-by-blackberries-eXdKs9d37Sc
+- coconut-milk-tea: Alexander Mils, https://unsplash.com/photos/white-liquid-in-clear-glass-cup-w8POFpfCRP8
+- chocolate-bubble-tea: Mon Jester, https://unsplash.com/photos/a-tall-glass-filled-with-liquid-sitting-on-top-of-a-wooden-table-VqQDk11L3UU
+- chocolate-dream: pure julia, https://unsplash.com/photos/chocolate-cake-on-white-ceramic-plate-dCnrR58HNlg
+- red-velvet: monserrat nunez, https://unsplash.com/photos/a-slice-of-red-velvet-cake-with-strawberries-on-top-cwggT0-5iF4
+- honey-cake: Diliara Garifullina, https://unsplash.com/photos/sliced-of-cake-on-white-ceramic-plate-diVU8-tGO0U
+- vanilla-berry: Summer Time, https://unsplash.com/photos/a-cake-with-strawberries-and-blueberries-on-a-plate-7ourhaJ2sJc
+- chocolate-praline: Charis Filer, https://unsplash.com/photos/a-close-up-of-a-cake-on-a-plate-2pBYrK7a9yE
+- strawberry-velvet: Léo Roza, https://unsplash.com/photos/a-piece-of-cake-with-white-frosting-and-strawberries-on-top-n6IUwF9XeXo
+- caramel-delight: Toa Heftiba, https://unsplash.com/photos/round-cake-on-stand-zXBSstd3yro
+- coconut-cloud: Chinh Le Duc, https://unsplash.com/photos/round-icing-covered-white-cake-on-round-white-and-green-floral-ceramic-saucer-beside-gray-fork-on-brown-wooden-table-CtrEJu5vUg0
+- mango-passion: Gisela Kretzschmar, https://unsplash.com/photos/round-cake-on-saucer-a_HNk7r6zUA
+- new-york-cheesecake: mahyar mirghasemi, https://unsplash.com/photos/a-piece-of-cheesecake-on-a-green-plate-z35wEXJ8kvA
+- strawberry-cheesecake: Orkun Orcan, https://unsplash.com/photos/a-piece-of-cheesecake-on-a-plate-next-to-a-cup-of-coffee-7yhu6txevQA
+- blueberry-cheesecake: Praewthida K, https://unsplash.com/photos/slice-of-berry-cake-Em-w4Kctk0Y
+- chocolate-cheesecake: Med Wael Laraiedh, https://unsplash.com/photos/a-piece-of-cake-sitting-on-top-of-a-white-plate-oqy0C3Fzt7g
+- caramel-cheesecake: Kivanc Erdirik, https://unsplash.com/photos/a-piece-of-cheesecake-on-a-black-plate-RDs5emUYWa4
+- pistachio-cheesecake: Inna Safa, https://unsplash.com/photos/a-piece-of-cake-on-a-plate-with-a-fork-4chTpEzG6kI
+- raspberry-cheesecake: Kofi Okyere, https://unsplash.com/photos/strawberry-cake-on-white-ceramic-plate-xx1USWIvIFc
+- oreo-cheesecake: Zakaria Zayane, https://unsplash.com/photos/a-piece-of-cake-on-a-black-plate--6f9TEsgm_A
+- croissant: Vicky Nguyen, https://unsplash.com/photos/a-croissant-sitting-on-top-of-a-cork-coaster-a4xoMVKzbak
+- eclair: Emre ÇOBAN, https://unsplash.com/photos/a-chocolate-eclair-with-fresh-berries-on-a-white-plate-ZIVhImrOI3w
+- macarons: Chelsea Audibert, https://unsplash.com/photos/french-macaroons-with-different-colors-hV1gChgMa-k
+- tartlet: Oliver-Timm Haarmann, https://unsplash.com/photos/strawberry-and-blueberry-pie-on-brown-wooden-table-p6OLZPnq810
+- profiteroles: AmirHadi Manavi Moghadam, https://unsplash.com/photos/profiteroles-with-chocolate-and-pistachios-dessert-3o2t8o1P0Ko
+- brownie: Larissa Uemura, https://unsplash.com/photos/brown-cookies-on-white-table-S2KGqxh-10E
+- cookies: Jonathan Adams, https://unsplash.com/photos/freshly-baked-chocolate-chip-cookies-stacked-on-a-plate-D8-OhOeokjg
+- cinnabon: Eve Maier, https://unsplash.com/photos/a-plate-of-food-on-a-table-toUmtRwoWCA
+- tiramisu: mediha ekici, https://unsplash.com/photos/a-delicious-tiramisu-dessert-in-a-glass-dish-v5m_Dm7BQ_c
+- panna-cotta: Andreas Conrad FrontRowSociety, https://unsplash.com/photos/white-dessert-with-raspberries-and-chocolate-B18LW-lEad0
+- place-tables: Elist Nguyen, https://unsplash.com/photos/empty-cafe-tables-and-chairs-with-dim-lighting-KT0FeBOOfiY
+- place-lamp: Elist Nguyen, https://unsplash.com/photos/rustic-wooden-table-with-overhead-lamps-in-dimly-lit-room-YISEqk2Zbq4
+- place-window: Jason Chung, https://unsplash.com/photos/sunlight-streams-through-a-window-onto-two-bar-stools-EGU0c37idAA
+- place-counter: Monaz Hastam, https://unsplash.com/photos/a-modern-cafe-counter-with-pastries-and-coffee-machine-FY5R1vaNQY4
+- hands-barista: Lachlan Rennie, https://unsplash.com/photos/a-person-pouring-a-cup-of-coffee-into-a-cup-DfnB0rROtmM
+- hands-dough: Dixit Dhinakaran, https://unsplash.com/photos/a-person-standing-in-front-of-a-pan-of-food-J8KMpp5yDCM
+- hands-sugar: Zoe, https://unsplash.com/photos/person-holding-pink-and-white-cake-RXawktAITV4
+- hands-flour: Mae Mu, https://unsplash.com/photos/person-pouring-flour-on-table-beside-eggs-and-whisk-rgRbqFweGF0
+- beans-macro: Nathan Dumlao, https://unsplash.com/photos/brown-coffee-beans-on-brown-wooden-table-A4rdLcv4M-o
+- display-case: Peace Creative, https://unsplash.com/photos/a-display-case-filled-with-lots-of-different-types-of-pastries-pVY9k8pzTzM
+- espresso-pour: Kevin Butz, https://unsplash.com/photos/espresso-cups-on-espresso-maker-BBFRIGifYQ8
+- espresso-cup: GC Libraries Creative Tech Lab, https://unsplash.com/photos/espresso-dripping-into-a-porcelain-mug-from-a-steel-machine-wiOEVPVRfW4
+- table-top: Sharath R Panicker, https://unsplash.com/photos/white-ceramic-cup-with-saucer-on-brown-wooden-table-GzhJCA5ON9Y
+- pistachio: Emmanuel Phaeton, https://unsplash.com/photos/a-pile-of-green-and-brown-rocks-72_vk_26T64
+- chocolate: Has Tahishi, https://unsplash.com/photos/a-close-up-view-of-chocolate-flowing-in-a-bowl-67j_Tv-Ub-8
+- steam: Shutter Speed, https://unsplash.com/photos/black-mug-with-rising-steam-mfM5NxK8mxs
+- shot-espresso: Nathan Dumlao, https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-on-silver-and-black-espresso-machine-dvuHNTJxIsg
